@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>max<br><br> <br>If it needs a cloud account, I'll build my own version.<br><br>About me<br>I solder, write C, and build tools for my own workbench that keep working when the internet doesn't. Lynxiv Hub started because my parts drawer was chaos. Now it tracks every part I own and tells me what I can build with them.<br><br>Working on<br>Lynxiv Hub, a self-hosted parts inventory and build tracker<br><br>Learning<br>Godot and game development<br><br>Ask me about<br>Arduino, ESP32, C, Electron, Linux<br><br>Fun fact<br>My project list grows faster than my parts drawer.
+Name / title<br>max<br><br>Subtitle / tagline<br>If it needs a cloud account, I'll build my own version.<br><br>About me<br>I solder, write C, and build tools for my own workbench that keep working when the internet doesn't. Lynxiv Hub started because my parts drawer was chaos. Now it tracks every part I own and tells me what I can build with them.<br><br>Working on<br>Lynxiv Hub, a self-hosted parts inventory and build tracker<br><br>Learning<br>Godot and game development<br><br>Ask me about<br>Arduino, ESP32, C, Electron, Linux<br><br>Fun fact<br>My project list grows faster than my parts drawer.
 
 
 # 💻 Tech Stack:
